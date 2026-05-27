@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525021127574",
+    "project_id": "remindernotificationapp-62990",
+    "storage_bucket": "remindernotificationapp-62990.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525021127574:android:bd4d8537ec35a0a99973b7",
+        "android_client_info": {
+          "package_name": "com.reminder.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNyx5j2mPSOew6vnLq2MyNBgep0IYJb04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
